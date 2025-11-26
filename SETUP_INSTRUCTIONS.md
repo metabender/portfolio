@@ -8,21 +8,16 @@
 - **Location**: Root directory (same folder as index.html)
 
 ### 2. Add Your 4 Portfolio UI Images
-Place these files in the root directory:
-- **project1.jpg** - Your first UI design
-- **project2.jpg** - Your second UI design
-- **project3.jpg** - Your third UI design
-- **project4.jpg** - Your fourth UI design
+Save the 4 images you provided with these exact filenames in the root directory:
 
-**Recommended specs**: 1200x750px, high quality JPG or PNG
+- **project1.jpg** - Restaurant Shop UI (with Ingredients/Furniture crates)
+- **project2.jpg** - Rebirth & Ore Index UI (rebirth system interface)
+- **project3.jpg** - Combat HUD (health/energy bars with ability keys)
+- **project4.jpg** - Voting System UI (Map & Gamemode voting interface)
 
-### 3. Customize Project Names (Optional)
-Edit `index.html` and find each portfolio item to update:
-- Project titles (e.g., "Your UI Design #1" → "Nova Dashboard")
-- Categories (e.g., "UI/UX Design" → "Game Interface")
-- Tags (e.g., change "Roblox" to your specific tags)
+**Recommended specs**: 1200x750px or original resolution, high quality JPG or PNG
 
-### 4. Update Contact Info
+### 3. Update Contact Info (Required)
 In `index.html`, search for:
 - Discord username
 - Email address

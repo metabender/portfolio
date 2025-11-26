@@ -110,39 +110,31 @@ Need something unique? Custom quotes available for larger projects.
 **Section Tag:** Recent Projects
 **Section Title:** Past Work
 
-### User's 4 UI Showcases
+### Portfolio Showcases (4 Total)
 
-**Project 1:**
-- Title: Your UI Design #1
-- Category: UI/UX Design
-- Tags: Roblox, Interface
+**Project 1: Restaurant Shop UI**
+- Title: Restaurant Shop UI
+- Category: Game Interface Design
+- Tags: Roblox, Shop System, Crates
+- Description: Complete shop interface featuring tabbed navigation, limited-time starter packs, and ingredient/furniture crate systems with pricing and timers
 
-**Project 2:**
-- Title: Your UI Design #2
-- Category: UI/UX Design
-- Tags: Dashboard, Modern
+**Project 2: Rebirth & Ore Index**
+- Title: Rebirth & Ore Index
+- Category: Progression System UI
+- Tags: Roblox, Rebirth, Inventory
+- Description: Dual-panel progression interface showcasing rebirth unlock system and ore collection tracker with inventory management
 
-**Project 3:**
-- Title: Your UI Design #3
-- Category: UI/UX Design
-- Tags: Futuristic, HUD
+**Project 3: Combat HUD**
+- Title: Combat HUD
+- Category: In-Game HUD Design
+- Tags: Roblox, HUD, Combat
+- Description: Immersive combat heads-up display featuring health/energy/posture bars and ability key bindings in a cinematic presentation
 
-**Project 4:**
-- Title: Your UI Design #4
-- Category: UI/UX Design
-- Tags: Minimal, Clean
-
-### Example Projects (Placeholders)
-
-**Project 5:**
-- Title: Orbit Ecommerce Landing
-- Category: Web Design
-- Tags: Landing Page, Space Theme
-
-**Project 6:**
-- Title: Neon HUD Concept
-- Category: Interface Design
-- Tags: Gaming, Neon
+**Project 4: Voting System UI**
+- Title: Voting System UI
+- Category: Interactive Voting Interface
+- Tags: Roblox, Voting, Multiplayer
+- Description: Clean dual-panel voting system for maps and gamemodes with real-time countdown timers and visual selection feedback
 
 ---
 

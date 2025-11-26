@@ -38,45 +38,19 @@ Replace the placeholder with your actual banner image:
 
 ### **REQUIRED: Add Your 4 UI Designs**
 
-Add your portfolio pieces:
+Save your 4 UI design images with these exact filenames:
 
-1. **project1.jpg** - Your first UI design showcase
-2. **project2.jpg** - Your second UI design showcase
-3. **project3.jpg** - Your third UI design showcase
-4. **project4.jpg** - Your fourth UI design showcase
+1. **project1.jpg** - Restaurant Shop UI (Ingredients/Furniture crates interface)
+2. **project2.jpg** - Rebirth & Ore Index UI (Progression system)
+3. **project3.jpg** - Combat HUD (Health/energy bars with abilities)
+4. **project4.jpg** - Voting System UI (Map & gamemode voting)
 
 **Recommended specifications:**
-- **Size**: 1200x750px (16:10 aspect ratio)
+- **Size**: Original resolution or 1200x750px minimum
 - **Format**: JPG or PNG
 - **Quality**: High resolution for crisp display
 
-### Updating Project Information
-
-To customize the project titles and tags, edit the HTML in `index.html`:
-
-```html
-<!-- Example for Project 1 -->
-<div class="portfolio-item" data-project="1">
-    <div class="portfolio-image">
-        <img src="project1.jpg" alt="UI Design Project 1" class="project-img">
-        <div class="portfolio-overlay">
-            <div class="portfolio-info">
-                <h3 class="project-title">Your UI Design #1</h3>
-                <p class="project-category">UI/UX Design</p>
-                <div class="project-tags">
-                    <span class="tag">Roblox</span>
-                    <span class="tag">Interface</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-```
-
-Simply update:
-- `project-title`: Change "Your UI Design #1" to your project name
-- `project-category`: Update the category
-- `tag` spans: Modify or add tags that describe your project
+**Portfolio titles and descriptions have already been customized for your designs!** See `IMAGE_GUIDE.md` for a visual reference of which image corresponds to which filename.
 
 ## 🚀 Quick Start
 
